@@ -59,7 +59,7 @@
       "proUrl": "https://eventscalendaraddons.com/plugin/events-shortcodes-pro/",
       "docsUrl": "https://eventscalendaraddons.com/docs/events-shortcodes-pro/",
       "demoUrl": "https://eventscalendaraddons.com/demos/events-shortcodes-pro/",
-      "videoId": "uL3ToWGncbM"
+      "videoId": "uL5GVCcIiEU"
     },
     "widgets": {
       "name": "Events Widgets for Elementor",
@@ -216,6 +216,8 @@
           "tabDesc": "For Bricks Builder",
           "description": "Show events inside Bricks Builder using the Events element from Shortcodes & Blocks.",
           "feature": "advanced Bricks styling",
+          "videoId": "JCY4PyFQqGU",
+          "videoIdPro": "94lNMQ1oxVE",
           "docsUrl": "https://eventscalendaraddons.com/doc/display-events-bricks-theme-builder/",
           "demoUrl": "https://eventscalendaraddons.com/bricks/list/",
           "demoUrlPro": "https://eventscalendaraddons.com/bricks/grid/",

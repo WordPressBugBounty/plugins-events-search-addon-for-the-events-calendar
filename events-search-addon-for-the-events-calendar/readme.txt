@@ -3,9 +3,9 @@ Contributors: satindersingh, narinder-singh, coolplugins, eventscalendaraddons
 Donate link: https://donate.stripe.com/5kQdR92iBevO75WbPm6c00i
 Tags: event calendar, the events calendar, filter, search, events
 Requires at least: 6.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.0.4
+Stable tag: 2.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -142,7 +142,7 @@ Looking for an event widget for Elementor? This addon provides widgets to show e
 * **[Events Shortcodes for The Events Calendar](https://eventscalendaraddons.com/plugin/events-shortcodes-pro/?utm_source=ecsa_plugin&utm_medium=readme&utm_campaign=get_pro&utm_content=more_addons):**
 Display events anywhere on your website using [flexible shortcodes](https://eventscalendaraddons.com/doc/the-events-calendar-shortcode-attributes/?utm_source=ecsa_plugin&utm_medium=readme&utm_campaign=docs&utm_content=more_addons). Show upcoming events, past events, featured events, or category-based event listings in list, grid, slider, timeline, masonry, accordion, and more.
 
-https://youtu.be/uL3ToWGncbM
+https://youtu.be/uL5GVCcIiEU
 
 * **[Events Speakers & Sponsors](https://eventscalendaraddons.com/plugin/events-speakers-and-sponsors/?utm_source=ecsa_plugin&utm_medium=readme&utm_campaign=get_pro&utm_content=more_addons):**
 Add dedicated speakers and sponsors sections inside your event pages. Showcase keynote speakers, guest presenters, partners, and sponsors with structured layouts to increase credibility and improve event promotion.
@@ -277,6 +277,11 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 3. Search & filter bar style settings
 
 == Changelog ==
+
+= 2.0.5 | DEC 14, 2026 =
+* Updated: The Bricks Builder and Events Shortcode walkthrough videos.
+* Tested upto: The Events Calendar version 6.18.6.
+* Tested upto: WordPress version 7.2.
 
 = 2.0.4 | NOV 16, 2026 =
 * Fixed: Saved Default sort, including Date (latest first), now applies to the event list and the settings preview.
